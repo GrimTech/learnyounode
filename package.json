@@ -1,0 +1,13 @@
+{
+  "name": "learnyounode",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "through2-map": "^4.0.0"
+  }
+}
